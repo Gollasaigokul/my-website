@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Name | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background: #020617;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+    }
+
+    .hero span {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #1e293b;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 5px;
+    }
+
+    .project {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>GOLLA SAI GOKUL</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hi, I'm <span>GOKUL</span> 👋</h1>
+  <p>I build modern websites and web apps.</p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+   Detail-oriented Computer Science graduate with expertise in Artificial Intelligence and Machine Learning.
+Developed intelligent systems using Python and TensorFlow, focusing on data preprocessing, model training, and
+algorithm deployment. Experienced in database management and software optimization, driving impactful solution
+through data-driven methodologies.
+
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Machine learning</span>
+     <span>Artificial</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>AI Powered Object Detection</h3>
+    <p>AI Powered Object Detection and Prediction from Remote Sensing Images,Deep learning-based object
+detection and prediction in aerial imagery. python, yolo v5, LSTM</p>
+  </div>
+
+  <div class="project">
+    <h3>Age And Gender Classification</h3>
+    <p> Age And Gender Classification Using CNN built a CNN model for classifying age and gender from
+images using Python, Kera’s. python, ML</p>
+  </div>
+    <div class="project">
+    <h3>Lidar Micro Drone</h3>
+    <p> Lidar Micro Drone with Proximity Sensing, for precise mapping, obstacle, and safe navigation, reduce
+mission. Python, Lidar sensors, drone items</p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <input type="text" placeholder="Gollasaigokul">
+  <input type="email" placeholder="gollasaigokul@gmail.com">
+  <textarea placeholder="Message"></textarea>
+  <button onclick="sendMessage()">Send</button>
+</section>
+
+<footer>
+  <p>© 2026 gokul</p>
+</footer>
+
+<script>
+function sendMessage() {
+  alert("Message sent!");
+}
+</script>
+
+</body>
+</html>
